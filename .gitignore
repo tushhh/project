@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Dataset (tracked in git - images are small enough)
+# data/
+
+# Model weights & checkpoints (large binary files)
+*.pt
+*.onnx
+*.h5
+results/*
+!results/report_notes/
+!results/T22_report.md
+!results/figures/
+
+
+# graphify knowledge-graph tool output (local dev tool, not a project artifact)
+graphify-out/
+
+# Streamlit config
+.streamlit/
+
+# Submission archives
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+CLAUDE.md
+.claude
+

@@ -1,0 +1,37 @@
+{
+  "simple_cnn": {
+    "display": "SimpleCNN+CBAM",
+    "test_accuracy": 0.895,
+    "f1_macro": 0.8901124020632355,
+    "f1_weighted": 0.8901124020632355,
+    "best_val_acc": 0.9880952380952381
+  },
+  "resnet18": {
+    "display": "ResNet18",
+    "test_accuracy": 0.945,
+    "f1_macro": 0.9446393348796426,
+    "f1_weighted": 0.9446393348796426,
+    "best_val_acc": 0.9928571428571429
+  },
+  "mobilenet_v3_small": {
+    "display": "MobileNetV3-Small",
+    "test_accuracy": 0.955,
+    "f1_macro": 0.9545579763840836,
+    "f1_weighted": 0.9545579763840836,
+    "best_val_acc": 0.9857142857142858
+  },
+  "efficientnet_b0": {
+    "display": "EfficientNet-B0",
+    "test_accuracy": 0.9725,
+    "f1_macro": 0.9727430513788984,
+    "f1_weighted": 0.9727430513788983,
+    "best_val_acc": 0.9904761904761905
+  },
+  "densenet121": {
+    "display": "DenseNet121 Multi-Scale",
+    "test_accuracy": 0.9525,
+    "f1_macro": 0.9516021437880655,
+    "f1_weighted": 0.9516021437880656,
+    "best_val_acc": 0.9880952380952381
+  }
+}

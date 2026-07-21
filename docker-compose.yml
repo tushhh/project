@@ -1,0 +1,24 @@
+services:
+  streamlit:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./deploy/best_model.pth:/app/deploy/best_model.pth:ro
+      - ./deploy/classes.json:/app/deploy/classes.json:ro
+    command: python -m streamlit run deploy/app.py
+    restart: unless-stopped
+
+  api:
+    build:
+      context: .
+      dockerfile: deploy/Dockerfile
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./deploy/best_model.pth:/app/deploy/best_model.pth:ro
+      - ./deploy/classes.json:/app/deploy/classes.json:ro
+    command: uvicorn deploy.api:app --host 0.0.0.0 --port 8000
+    restart: unless-stopped
