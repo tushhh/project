@@ -188,3 +188,4 @@ Training: AdamW (LR 1e-3) + CosineAnnealingLR + early stopping (patience 5). No 
 | Tan Yale | MobileNetV3-Small |
 | Lim Tze Kai | EfficientNet-B0 |
 | Ryson Toh Wei Feng | DenseNet121 MultiScale |
+"# project" 
